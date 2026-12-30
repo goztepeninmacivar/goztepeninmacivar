@@ -1,0 +1,49 @@
+1:"$Sreact.fragment"
+3:"/goztepeninmacivar/_next/static/chunks/12zzghlqdi8c5.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+10:"ViewportBoundary"
+11:I[97367,["$3"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3"],"$12"]
+14:"$Sreact.suspense"
+:HL["/goztepeninmacivar/_next/static/chunks/2ylvode242jpu.css","style"]
+2:T6d9,(function(){
+var K="acilis-deneme",w=window,s;try{s=w.sessionStorage}catch(e){}
+function kutu(b,m){if(document.getElementById("acilmadi"))return;var d=document.createElement("div");d.id="acilmadi";d.setAttribute("role","alert");d.innerHTML="<div><b>"+b+"</b><p>"+m+"</p><button type='button'>Tekrar dene</button></div>";(document.body||document.documentElement).appendChild(d);d.getElementsByTagName("button")[0].onclick=function(){try{s.removeItem(K)}catch(e){}w.location.reload()}}
+var gidiyor=false;
+w.__yeniden=function(){if(gidiyor)return true;var n=3;try{n=+(s.getItem(K)||0);s.setItem(K,String(n+1))}catch(e){}
+if(n>=3){kutu("Oyun tam inemedi","İnternet bağlantın kopuyor olabilir. Mümkünse Wi-Fi'ye geç, sonra tekrar dene.");return false}
+gidiyor=true;setTimeout(function(){w.location.reload()},700+n*900);return true};
+function eski(){kutu("Tarayıcın bu oyun için eski","Telefonunu ya da tabletini Ayarlar'dan güncelle (iPhone ve iPad'de Genel, Yazılım Güncelleme), sonra tekrar dene. Güncelleme çıkmıyorsa başka bir cihazdan gir.")}
+w.addEventListener("error",function(e){var t=e.target;if(w.__acildi)return;if(t&&t.tagName==="SCRIPT"&&t.src&&t.src.indexOf("/_next/")>0)w.__yeniden();else if(/SyntaxError/.test(String(e.message)))eski()},true);
+w.addEventListener("load",function(){try{var g=document.createElement("canvas").getContext("webgl2");if(!g)eski();else{var x=g.getExtension("WEBGL_lose_context");if(x)x.loseContext()}}catch(e){}});
+w.addEventListener("beforeinstallprompt",function(e){e.preventDefault();w.__kur=e;var o=document.createEvent("Event");o.initEvent("kurhazir",false,false);w.dispatchEvent(o)});
+var z=setInterval(function(){if(w.__acildi){clearInterval(z);try{s.removeItem(K)}catch(e){}}},1000);
+})();7:X
+a:X
+a:C
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],"$Lc","$Ld"]}]}]],null,"$Le"]}],"p":"$@f","v":null,"s":"$7"}}]]
+8:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/goztepeninmacivar/_next/static/chunks/2ylvode242jpu.css","precedence":"next"}],["$","script","script-0",{"src":"/goztepeninmacivar/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"tr","children":["$","body",null,{"className":"Hte9Kq_className","children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#b5151b"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Gürsel Aksel Stadyumu 3B gezi"}],"$L15","$L16","$L17","$L18","$L19","$L1a","$L1b"]}]}],null]}],"$L1c"]}],"p":"$@1d","v":null,"s":"$7"}},"u":"$@1e","b":"VS_m59SKHFr8k5SP_HyaV"}
+1f:I[97367,["$3"],"OutletBoundary"]
+21:I[27201,["$3"],"IconMark"]
+c:["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}]
+d:["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]
+e:["$","$L1f",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+15:["$","meta","1",{"name":"description","content":"İzmir'deki Gürsel Aksel Stadyumu'nun ölçekli 3B modeli. Koltuğundan sahaya bak, sembolik hatıra biletini al. Resmî site değildir."}]
+16:["$","link","2",{"rel":"manifest","href":"/goztepeninmacivar/uygulama.webmanifest"}]
+17:["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}]
+18:["$","meta","4",{"name":"apple-mobile-web-app-title","content":"Gürsel Aksel"}]
+19:["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}]
+1a:["$","link","6",{"rel":"apple-touch-icon","href":"/goztepeninmacivar/ikon/ikon-180.png"}]
+1b:["$","$L21","7",{}]
+1c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+7:300
+20:null
+1e:true
+7:C
+9:"$undefined"
+6:"$undefined"
+1d:"$undefined"
+f:"$undefined"
