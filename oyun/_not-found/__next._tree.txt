@@ -1,4 +1,4 @@
 :HL["/goztepeninmacivar/_next/static/chunks/3_ryagv3tew7d.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"4uzC0ujmW3PuME3nQHJoP","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"8nD58UtquXaEU5xEGkOJh","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
