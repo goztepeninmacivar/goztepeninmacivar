@@ -1,6 +1,6 @@
-:HL["/goztepeninmacivar/_next/static/chunks/0m6xdntlqpn7e.css","style"]
+:HL["/goztepeninmacivar/_next/static/chunks/30vgop8oohbfs.css","style"]
 :HL["/goztepeninmacivar/_next/static/media/068feab4deafcd0f-s.p.0_kz_z3o_slvt.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/goztepeninmacivar/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/goztepeninmacivar/_next/static/chunks/0y90f1ynw40np.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"ajPmDEghQW-E7FZX4nMXV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"9JrD1ollTzMyhCha_LFE0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
