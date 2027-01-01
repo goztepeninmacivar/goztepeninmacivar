@@ -1,4 +1,4 @@
-:HL["/goztepeninmacivar/_next/static/chunks/2ivaqrz6o1qr4.css","style"]
+:HL["/goztepeninmacivar/_next/static/chunks/0csa7tu779jf0.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"j5-BKd8FQFIU0-RkDbfNh","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"BTcF9STkbTvdQKkfI2uBP","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
