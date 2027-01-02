@@ -3,4 +3,4 @@
 :HL["/goztepeninmacivar/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/goztepeninmacivar/_next/static/chunks/0y90f1ynw40np.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"9BegC3qKurAmlg2iunH4U","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"YQahYEyt7m32zuZzbpGGe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
